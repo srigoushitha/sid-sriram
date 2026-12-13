@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sid Sriram | Music Archive</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+    <nav>
+        <h2>SID<span>.</span></h2>
+        <div>
+            <a href="#about">About</a>
+            <a href="#music">Discography</a>
+            <a href="#fanclub">Fan Club</a>
+        </div>
+    </nav>
+
+    <div class="hero-content">
+        <p>THE VOICE OF EMOTIONS</p>
+        <h1>SID <span>SRIRAM</span></h1>
+        <h3>A Voice That Touches Every Heart</h3>
+        <a href="#music" class="btn">Explore Music</a>
+    </div>
+</header>
+
+<section id="about">
+    <h2>About Sid Sriram</h2>
+    <p>
+        Sid Sriram is an Indian playback singer, songwriter and music producer.
+        He is famous for his expressive voice and beautiful songs in Tamil,
+        Telugu and other Indian languages. His music connects deeply with
+        listeners through emotion and melody.
+    </p>
+</section>
+
+<section id="music">
+    <h2>Music Discography</h2>
+
+    <input type="text" id="search" placeholder="Search your favourite song...">
+
+    <select id="language">
+        <option value="all">All Languages</option>
+        <option value="Tamil">Tamil</option>
+        <option value="Telugu">Telugu</option>
+    </select>
+
+    <div id="song-list"></div>
+</section>
+
+<section id="fanclub">
+    <h2>Fan Club & Feedback</h2>
+
+    <form id="feedbackForm">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <input type="text" id="song" placeholder="Favourite Song" required>
+
+        <select id="rating" required>
+            <option value="">Select Rating</option>
+            <option>Excellent</option>
+            <option>Very Good</option>
+            <option>Good</option>
+        </select>
+
+        <textarea id="comments" placeholder="Your Feedback"></textarea>
+
+        <button type="submit">Submit Feedback</button>
+    </form>
+
+    <p id="message"></p>
+</section>
+
+<footer>
+    <p>© 2026 Sid Sriram Music Discography Archive</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
